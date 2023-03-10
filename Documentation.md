@@ -208,7 +208,7 @@
 > >***
 
 > > ### [`.position-{value`}(`.{top/start/bottom/start}-{value}/.translate-middle[-{x/y}]`)](https://github.com/g-silveri/bEssEx/wiki/Documentation#position)
-> All [position values](https://getbootstrap.com/docs/5.0/utilities/position/#position-values) made responsive with media queries through Bootstrap's [utility API](https://getbootstrap.com/docs/5.0/utilities/api/) while keeping the remaining features.
+> All [position values](https://getbootstrap.com/docs/5.0/utilities/position/#position-values) made responsive (including properties `unset` classes) with media queries through Bootstrap's [utility API](https://getbootstrap.com/docs/5.0/utilities/api/) while keeping the remaining features.
 >
 > >ㅤ[`.progress` (> `.progress-bar`) + `.position-*`](https://getbootstrap.com/docs/5.0/utilities/position/#examples)
 
