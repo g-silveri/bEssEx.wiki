@@ -1,5 +1,6 @@
 # Welcome to the Bootstrap Essentials Extension wiki!
 **This fork was intended to be an expansion of Bootstrap's most useful and commonly used properties.**<br />
+
 **For supplementary background information, please refer to their [official documentation](https://getbootstrap.com/docs/5.0/).**
 
 ***
@@ -54,8 +55,6 @@
 > > > <b>[</b>optional complementary structure<b>]</b>
 > > > <b>{</b>group values designation<b>}</b>
 > > > possible<b>/</b>generic values
-> > >
-> > >
 > > >
 > > > </pre>
 
